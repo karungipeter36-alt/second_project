@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body id="dem">
+  <h1>HI,</h1>
+  <button type="button" id="sbt">RED</button>
+  <p id="demo"></p>
+    <p id="d"></p>
+
+  <script>
+    let game={
+      Name:"peter",
+      Age:24,
+      year:2031,
+    };
+    function info(){
+    return `My name is ${this.Name}.I am ${this.Age} years old and i stared earnig millions in the year ${this.year}.I bless God for his grace toword me.`;      
+    }
+    document.getElementById("d").innerHTML=info.call(game);
+    
+    document.getElementById("sbt").addEventListener("click",function(){
+    setTimeout(function(){
+      let name;
+     name= prompt("What is you name?");
+      let x=`WELCOME ${name}`;
+      document.getElementById("demo").innerHTML=x;
+      document.getElementById("dem").style.background="red";
+    },1500)
+    });
+  </script>
+</body>
+</html>

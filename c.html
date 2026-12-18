@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KARUNGI'S KITCHEN</title>
+</head>
+<style>
+  *{
+    box-sizing: border-box;}
+
+.one-div{
+  
+  background-color: #555;
+  padding: 0;
+
+}
+.two{
+  display:grid;
+  grid-template-columns: auto auto auto auto auto;
+  margin: 0;
+padding: 0;
+list-style-type: none;
+ 
+}
+li{
+  color: aliceblue;
+  text-align: center;
+  padding: 12px 14px;
+  cursor: pointer;
+ transition: 1s ease;
+ transform: scale(1.1);
+}
+li:hover{
+  background-color: rgba(209, 218, 227, 0.696);
+   
+}
+li:active{
+  background-color:red;
+ transition: 1s ease;
+}
+body{
+background-image: url("https://www.bing.com/th/id/OIP.e7zHsWTE-ExcPFaH_5xxbgHaEO?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.5&pid=ImgAns&rm=2");
+background-size: cover;
+background-position:auto;
+}
+h1{
+  color: blue;
+  text-align: center;
+}
+.three{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+select{
+  background-color:linear-gradient(red,blue,green,yellow,orange,#333333);
+  padding:9px;
+  background-color:orange;
+}
+img{
+  border:25px;
+  border-radius: 40px;
+  text-align: right;
+
+}
+</style>
+<body>
+  <div class="one-div">
+    <ul class="two">
+      <li id="home">HOME</li>
+      <li id="about">SERVICE</li>
+      <li id="contact">CONTACT</li>
+      <li id="order">ORDER</li>
+      <li id="login">SIGN IN</li>
+    </ul>
+  </div>
+  <h1>WELCOME,FEEL FREE TO ORDER ANYTHING </h1>
+  <h1>MENU</h1>
+  <div class="three">
+  <select class="three">
+   <option>see your intrest</option>
+    <option>piza</option>
+    <option>flied meat</option>
+    <option>white and red meat</option>
+    <option>traditional food</option>
+    <option>many more</option>
+    <option>Chapati</option>
+     <option>Modern delicacies</option>
+      <option>Chapati</option>
+     <option>backed cake</option>
+  </select>
+  </div>
+  <img src="https://www.nairobitransporters.ke/wp-content/uploads/2025/01/MOTOCYCLE-DELIVERY.jpg" height="11%" width="11%" float="right" >
+
+  <p id="demo"></p>
+  <script>
+   document.getElementById("home").addEventListener("click",function(){
+    let y=document.getElementById("home");
+    setTimeout(function(){
+      window.location.href="home.html";
+    },1500);
+   });
+
+    document.getElementById("about").addEventListener("click",function(){
+    let y=document.getElementById("about");
+    setTimeout(function(){
+      window.location.href="about.html";
+    },1500);
+   });
+
+document.getElementById("order").addEventListener("click",function(){
+    let y=document.getElementById("order");
+    setTimeout(function(){
+      window.location.href="order.html";
+    },1500);
+   });
+
+   document.getElementById("contact").addEventListener("click",function(){
+    let y=document.getElementById("contact");
+    setTimeout(function(){
+      window.location.href="contact.html";
+    },1500);
+   });
+
+   document.getElementById("login").addEventListener("click",function(){
+    let y=document.getElementById("login");
+    setTimeout(function(){
+      window.location.href="login.html";
+    },1500);
+   });
+
+  </script>
+</body>
+</html>

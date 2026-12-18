@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+ <input type="password" id="pass" required maxlength="9"> <br>
+<input type="password" id="con" required maxlength="9"><br>
+ <button type="button" id="submit">confirm</button>
+ <p id="demo"></p>
+  <p id="de"></p>
+
+ <script>
+  add();
+document.getElementById("submit").addEventListener("click",function(event){
+  event.preventDefault();
+  let text="";
+  let y=document.getElementById("pass").value;
+  let x=document.getElementById("con").value;
+
+  if(y===x){
+  if(y.includes("#")){ text="Valid password.Redirectiing...";
+   sessionStorage.setItem("isLoggedIn", "true");
+setTimeout(function(){
+  window.location.replace("b.html");
+},5000);}
+
+  else{ text=`invalid password your password must contain @ or # and atleast 8 characters`;}}
+  else{text="password not matched";}
+  
+
+document.getElementById("demo").innerHTML=text;
+});
+function add(){
+  let y="This is a system that is created to enhance learning and e-learnig control";
+  let k=document.getElementById("de");
+  k.innerHTML=y;
+  k.style.fontSize="30px";
+  k.style.color="blue";
+}
+
+ </script>
+</body>
+</html>
